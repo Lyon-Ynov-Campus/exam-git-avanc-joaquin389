@@ -14,3 +14,6 @@ go run main.go
 ```
 
 Le serveur sera accessible sur http://localhost:8080
+
+git reset est une opération locale et n'affecte pas le dépôt distant. 
+Si vous avez déjà poussé les commits que vous souhaitez annuler, vous devriez utiliser git revert à la place.
